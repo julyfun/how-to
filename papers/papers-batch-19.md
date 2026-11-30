@@ -41,3 +41,8 @@ UW 华盛顿大学，xiang fan | https://www.alphaxiv.org/abs/2611.33158v1
 - UMI 动作标签覆盖率越高越好
 - Ego 与 UMI 1:1 采样最好
 - WM 部分原生输入比 DINO / SIGLIP / QWEN-VL 好
+
+## Any2Act (154)
+
+银河通用 https://www.alphaxiv.org/abs/2611.32353
+
