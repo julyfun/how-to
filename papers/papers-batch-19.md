@@ -61,7 +61,6 @@ shiqi li, cheng zhang, TAM（得克萨斯州农工）, NVIDIA | https://www.alph
 一套 hand-object interaction (HOI) real2sim 流水线.
 - VLM 给出文字 -> wilor 估计手 mano 几何参数 -> 物体用 moge-3 + foundation pose 估计位姿.
 
-
-- 4d-hof
-- lingbot-touch
-- mem-ttt
+- 结果：在 HO3D-v3 和 DexYCB bench 上比过去方法更快.
+- 消融：移除跨帧时序自注意力，重建严重变差
+- 局限：依赖可靠初始化；限制于单手、刚性物体
