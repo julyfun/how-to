@@ -16,6 +16,7 @@ confidence: 2
 
 除此以外，首版力求和原版一致.
 
-
+完成首版以后，一些更新方向：
+- 
 
 site: https://github.com/julyfun/survivalcraft-bevy
