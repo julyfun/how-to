@@ -46,3 +46,5 @@ UW 华盛顿大学，xiang fan | https://www.alphaxiv.org/abs/2611.33158v1
 
 银河通用 https://www.alphaxiv.org/abs/2611.32353
 
+
+real2worlds2real (real2sim)
