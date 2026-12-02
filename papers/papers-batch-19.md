@@ -52,7 +52,7 @@ ICL 特化 policy，做了数据 camera 对齐，同任务成对数据训练，�
 
 UCB, NV, ruihai wu | https://www.alphaxiv.org/pdf/2611.31098v2
 
-agentic real2sim，然后 sim 扰动（可以扰动操作物体）和 dagger（用其他策略，不是人类扰动），agentic 优化全流程.
+agentic real2sim，然后 sim 扰动（可以扰动操作物体）和 dagger（用其他策略，并非人类干预），agentic 优化全流程.
 
 - 4d-hof
 - lingbot-touch
