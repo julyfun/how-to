@@ -8,5 +8,14 @@ assume-you-know: [computer]
 confidence: 2
 ---
 
+作为 Survivalcraft 老玩家，我长久以来期待的场景就是它能支持远程联机，而大量的玩家自动演化出部落，互相投射弓箭和炸药.
+
 我正在用 GPT、海量的 token 和积极的 steering 复现完整的 Survivalcraft 2.4，花了大半个星期已经基本可玩了. 游戏框架用了我比较喜欢的 bevy，人体工程学很好. 这个本本将会默认支持以下新功能：
 - 多人联机和自定义服务器
+- 中英文支持
+
+除此以外，首版力求和原版一致.
+
+
+
+site: https://github.com/julyfun/survivalcraft-bevy
