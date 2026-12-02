@@ -46,5 +46,14 @@ UW 华盛顿大学，xiang fan | https://www.alphaxiv.org/abs/2611.33158v1
 
 银河通用, 弋力, https://www.alphaxiv.org/abs/2611.32353
 
+ICL 特化 policy，做了数据 camera 对齐，同任务成对数据训练，训练模型具有判断所处示范进度的能力(从而 failure recovery); 接入新机器训练一个 1.9% 的 LoRA.
 
-## real2worlds2real (real2sim)
+## real2worlds2real (155)
+
+UCB, NV, ruihai wu | https://www.alphaxiv.org/pdf/2611.31098v2
+
+agentic real2sim，然后 sim 扰动（可以扰动操作物体）和 dagger（用其他策略，不是人类扰动），agentic 优化全流程.
+
+- 4d-hof
+- lingbot-touch
+- mem-ttt
