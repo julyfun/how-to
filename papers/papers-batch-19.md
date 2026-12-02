@@ -44,7 +44,7 @@ UW 华盛顿大学，xiang fan | https://www.alphaxiv.org/abs/2611.33158v1
 
 ## Any2Act (154)
 
-银河通用 https://www.alphaxiv.org/abs/2611.32353
+银河通用, 弋力, https://www.alphaxiv.org/abs/2611.32353
 
 
-real2worlds2real (real2sim)
+## real2worlds2real (real2sim)
