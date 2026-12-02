@@ -54,6 +54,14 @@ UCB, NV, ruihai wu | https://www.alphaxiv.org/pdf/2611.31098v2
 
 agentic real2sim，然后 sim 扰动（可以扰动操作物体）和 dagger（用其他策略，并非人类干预），agentic 优化全流程.
 
+## 4d-hof (156)
+
+shiqi li, cheng zhang, TAM（得克萨斯州农工）, NVIDIA | https://www.alphaxiv.org/abs/2610.08782
+
+一套 hand-object interaction (HOI) real2sim 流水线.
+- VLM 给出文字 -> wilor 估计手 mano 几何参数 -> 物体用 moge-3 + foundation pose 估计位姿.
+
+
 - 4d-hof
 - lingbot-touch
 - mem-ttt
