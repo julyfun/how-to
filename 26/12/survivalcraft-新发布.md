@@ -37,7 +37,7 @@ confidence: 2
     - 玩家可以用结构化数据自定义剧情和分享
 - 更多战斗操作空间
 - 快速安装弓箭和其他远程武器，点击将操作栏中最前面的物资上膛
-    - 手柄和键盘
+- 自动切换手柄和键盘
 - 跨平台和浏览器客户端
 
 site: https://github.com/julyfun/survivalcraft-bevy
