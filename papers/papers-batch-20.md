@@ -20,8 +20,9 @@ lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 - 消融：自监督 tactile-jepa 特征比 VAE/MAE(masked ae) 特征重建更好
 - future: 加入电容传感器，适配更多手
 
-## robolab & molmospace & robotagentbench
+## robolab & molmospace & robotagentbench (158)
 
 ## 其他 index
 - mem-ttt: robottt 但快速权重部分外挂
 - neso-rl: 用 pear 的数据 sft, 用进度reward来训练VLM RL, Neso-27B 在 LIBERO-Spatial仿真环境里做3个阶段的 on-policy RL后训练（树状课程学习+可验证进度 reward +分阶段上下文退火）
+- AMP: 苹果的
