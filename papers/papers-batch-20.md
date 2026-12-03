@@ -20,4 +20,7 @@ lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 - 消融：自监督 tactile-jepa 特征比 VAE/MAE(masked ae) 特征重建更好
 - future: 加入电容传感器，适配更多手
 
+## robolab & molmospace & robotagentbench
+
+
 - mem-ttt
