@@ -25,4 +25,4 @@ lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 ## 其他 index
 - mem-ttt: robottt 但快速权重部分外挂
 - neso-rl: 用 pear 的数据 sft, 用进度reward来训练VLM RL, Neso-27B 在 LIBERO-Spatial仿真环境里做3个阶段的 on-policy RL后训练（树状课程学习+可验证进度 reward +分阶段上下文退火）
-- AMP: 苹果的
+- AMP: 苹果的 agentic policies，VLM 写 python 并调用 harness SDK. 没什么特别的但是 robolab 分数很高.
