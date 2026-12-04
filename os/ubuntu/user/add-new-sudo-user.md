@@ -20,7 +20,7 @@ ref: https://blog.csdn.net/u011119817/article/details/100709942
 adduser <name>
 # type some unimportant infomation then
 
-usermod -aG sudo <name>
+sudo usermod -aG sudo <name>
 ```
 
 ## Appendix
