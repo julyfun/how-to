@@ -14,6 +14,9 @@ confidence: 2
     - 光影：Derivative Main v2.0.1
     - 原创整合包，版本为fabric1.20.1，添加了iris和钠等优化模组
 
+## 12/5
+- [ ] 人物攻击似乎没有手部动画
+
 ## 12/4
 
 migrating to bevy ecs.
