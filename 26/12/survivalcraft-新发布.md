@@ -47,5 +47,7 @@ Let's see current result:
 - 自动切换手柄和键盘
 - 支持跨平台和浏览器客户端
 - 支持自定义服装
+- 全局地图
+- 指派村民按照蓝图建造繁荣的城市
 
 site: https://github.com/julyfun/survivalcraft-bevy
