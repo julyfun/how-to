@@ -37,6 +37,12 @@ confidence: 2
 - [ ] 岩浆放置在落差为1的两个大平台中较高的那个边缘，扩散一次后，较高边缘上有3个块上存在岩浆这是合理的，但是这三个岩浆形状有bug均为无厚度的贴地平面. 水也一样
 - btw, follow @AGENT.md
 
+### 上线 TODO
+- [ ] UI
+- [ ] wasm
+- [ ] wasm 移动端
+- [ ] 材质包支持
+
 ## 12/4
 
 migrating to bevy ecs.
