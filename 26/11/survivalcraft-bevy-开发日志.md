@@ -23,7 +23,11 @@ confidence: 2
 
 ## 12/6
 - [TODO]
+- [ ] web 端刚进游戏转镜头有很大概率卡顿几百毫秒。后续
+
 - [ ] web 端所有背包中物体渲染失败（我用的是最新的 python tools/play_web.py --release）
+- [ ] 打开身体指标（显示生命移速等）的界面，目前会隐藏大量背景元素，其实应该和背包界面一样不影响后面元素. try to make the code short , consistant, and clean.
+- [ ] bug: web 端打开 C/E 后，按 ESC 似乎很大概率会触发两次 ESC，进入暂停。在暂停界面 ESC，甚至也有很大概率触发两次 ESC，直接再次暂停
 
 - [TODO]
 - [ ] 加载游戏本体时，现在是。改为类似上图的白色背景，但元素仅保留那个深灰色-绿色方块，那个是加载进度条
