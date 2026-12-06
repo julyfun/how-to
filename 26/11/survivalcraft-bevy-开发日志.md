@@ -23,9 +23,12 @@ confidence: 2
 
 ## 12/6
 - [TODO]
-- [ ] web 端刚进游戏转镜头有很大概率卡顿几百毫秒。后续
+- [ ] bug: 开启 C/E/G 和身体 等等界面后，sneak 键被隐藏了. 这个是 sneak 键代码条件写错了还是什么写错了，之前类似问题出现很多次了，给我讲解一下
+- [ ] fix: 开启 C/E 等界面不需要把快捷操作栏也加入放大缩小动画
+- [ ] 点击身体详情和睡觉按钮，没有按钮声音
+- [ ] 睡觉按钮应该会让第一人称相机下降和旋转，参考原游戏描述文件
 
-- [ ] web 端所有背包中物体渲染失败（我用的是最新的 python tools/play_web.py --release）
+- [x] web 端所有背包中物体渲染失败（我用的是最新的 python tools/play_web.py --release）
 - [ ] 打开身体指标（显示生命移速等）的界面，目前会隐藏大量背景元素，其实应该和背包界面一样不影响后面元素. try to make the code short , consistant, and clean.
 - [ ] bug: web 端打开 C/E 后，按 ESC 似乎很大概率会触发两次 ESC，进入暂停。在暂停界面 ESC，甚至也有很大概率触发两次 ESC，直接再次暂停
 
