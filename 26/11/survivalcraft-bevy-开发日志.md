@@ -15,6 +15,7 @@ confidence: 2
     - 原创整合包，版本为fabric1.20.1，添加了iris和钠等优化模组
 - 反作弊
 - 水和岩浆恒体积流通
+- 显示缺氧进度
 
 # future adjustments
 - 等级越高跳越高导致上台阶更慢
