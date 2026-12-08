@@ -352,7 +352,7 @@ LiberAI（北京，将闲）
 
 星动纪元 (ROBOTERA)
 - 组成：清华陈建宇(Ctrl-World)，总部北京。
-- 学术：Era0
+- 学术：Era0, fast-rua
 - 产品：XHAND1
 
 松延动力 (noetix)
