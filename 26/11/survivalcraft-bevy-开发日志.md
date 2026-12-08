@@ -53,9 +53,11 @@ confidence: 2
 - [TDOO]
 - [ ] 安卓客户端帧率只有 30-50。提出激进优化方案，视距64的情况下目标90fps以上
 
-- [ ] 列出本项目 git 历史上出现过的大文件 (前20名）
+- [ ] 校对 untrack 问题
 
 - [WARNING]
+- [x] 列出本项目 git 历史上出现过的大文件 (前20名）
+
 - [x] 刚实测电脑在 trycloudflare web 端连接阿里云游玩，net 延迟持续显示 140ms ~ 200ms+.
 
 - [ ] pc / mac 需要默认去掉红绿灯 title bar. android 需要默认隐藏手机上方状态栏（就是时间 wifi 电量那个栏）
