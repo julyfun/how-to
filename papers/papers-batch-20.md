@@ -39,15 +39,22 @@ matches = robot.find("red block")
 object_info = robot.measure(matches[0])
 ```
 
-## cleo
+## cleo (160)
 
 UCB, junyi zhang, haiwen feng | https://www.alphaxiv.org/abs/2612.07934
 
-能打乒乓球、冰球和叠被子.
+能颠乒乓球、打冰球和六臂叠杯子.
+
+一种让 agent 仿真训练 policy 的框架，动机是“将推理转移到开发阶段”. 在仿真中，教师进行 OPD dagger. policy 架构用 pi05 和 qwen3.6-35B-A3B（输出 NAT 离散动作）. 支持用一个 qwen3.8-27B 做 sys2，不过论文没说哪些任务用了.
+
+## Neso (161)
+
+MolinX Team | https://www.alphaxiv.org/pdf/2612.02557
+
+> 用 pear 的数据 sft, 用进度reward来训练VLM RL, Neso-27B 在 LIBERO-Spatial仿真环境里做3个阶段的 on-policy RL后训练（树状课程学习+可验证进度 reward +分阶段上下文退火）
 
 ## 其他 index
 - mem-ttt: robottt 但快速权重部分外挂
-- neso-rl: 用 pear 的数据 sft, 用进度reward来训练VLM RL, Neso-27B 在 LIBERO-Spatial仿真环境里做3个阶段的 on-policy RL后训练（树状课程学习+可验证进度 reward +分阶段上下文退火）
+- neso-rl:
 - AMP: 苹果的 agentic policies，VLM 写 python 并调用 harness SDK. 没什么特别的但是 robolab 分数很高.
-
 - big bench: https://embodiverse.github.io/
