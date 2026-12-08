@@ -26,7 +26,24 @@ molmospaces 支持解耦后端.
 
 ## fast-rua (159)
 
-星动纪元
+星动纪元 (robotera)
+
+qwen3.8-27B 写 python, sft 蒸馏 astra 轨迹并直接 GRPO. 速度很快 & 能写字
+- future: 复杂规划和失败恢复可能需要更多思考; 力控、动态操作; 依赖 depth 会有噪声、遮挡、标定问题.
+
+> 2,793 条轨迹做 SFT，把每轮推理压到一百来 token，再在 LIBERO 上做 GRPO 训三十步。整套下来 650 卡时、推理一轮不到一秒，PEAR 那边则是两万卡时以及十四五秒
+
+例子: qwen3.8 write this:
+```python
+matches = robot.find("red block")
+object_info = robot.measure(matches[0])
+```
+
+## cleo
+
+UCB, junyi zhang, haiwen feng | https://www.alphaxiv.org/abs/2612.07934
+
+能打乒乓球、冰球和叠被子.
 
 ## 其他 index
 - mem-ttt: robottt 但快速权重部分外挂
