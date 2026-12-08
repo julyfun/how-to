@@ -38,6 +38,7 @@ confidence: 2
 - [ ] 语音
 - [x] UI：探测服务器
 - [ ] 不同玩家出生点如何
+- [ ] 备案和审核
 
 - [TODO]
 - [ ] 刚实测电脑在 trycloudflare web 端连接阿里云游玩，net 延迟持续显示 140ms ~ 200ms+.
