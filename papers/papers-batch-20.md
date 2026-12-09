@@ -13,7 +13,7 @@ confidence: 2
 ## lingbot-touch (157)
 lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 
-不同传感器用不同 mlp 编码，然后输入 "Haptic Transformer"（使用其自己提出的 "Tactile-JEPA" 预训练）进行编码. 本身参数量 21.76M. demo 有转钥匙之类的还是不错的.
+不同传感器用不同 mlp 编码，然后输进 "Haptic Transformer"（使用其自己提出的 "Tactile-JEPA" 预训练）进行编码. 本身参数量 21.76M. demo 有转钥匙之类的还是不错的.
 
 - 结果：接入本模块在 pi05 / lignbot-vla / dp / t-rex 上真机提点 14-25
     - 本身评估：指尖力恢复、接触中心定位、接触面积估计、未来力预测、触觉到视频帧检索
@@ -23,6 +23,8 @@ lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 ## robolab & molmospace & robotagentbench (158)
 
 molmospaces 支持解耦后端.
+
+robotagentbench (AetherAI UCSD):
 
 ## fast-rua (159)
 
