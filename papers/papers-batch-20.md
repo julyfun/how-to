@@ -24,7 +24,7 @@ lingbot, bing han, wei ning | https://www.alphaxiv.org/abs/2611.12806
 
 molmospaces 支持解耦后端.
 
-robotagentbench (AetherAI UCSD):
+robotagentbench (AetherAI thub.comUCSD):
 
 ## fast-rua (159)
 
