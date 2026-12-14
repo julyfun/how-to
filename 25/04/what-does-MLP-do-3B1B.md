@@ -5,17 +5,12 @@ tags: ["notes", "julyfun", "25", "04"]
 ---
 
 ### TLDR
-```
-E => Linear1 + Relu + Linear2
-Linear1 的第一行点乘 E，查询其“关于篮球和数字 23”的分量, Bias 修正
-ReLU 把 <0 直接视为 inactive
-Linear2 的第一列已经编码了“篮球和数字23”含义，它将“篮球和数字23”分量转回 E 所在空间
+
+d_ff 对于双层
 
 现代研究认为 FFN 充当了键值存储（Key-Value Memory）。d_ff 越大，模型能记住的“事实知识”就越多。(这么看来也不会缺秩，查询空间可以很大)
-```
 
 ### Detail
-第一个 Linear 查询
 
 ![image.png|600](https://how-to-1258460161.cos.ap-shanghai.myqcloud.com/how-to20250518022638.png)
 - 结构: Linear + ReLU + Linear
