@@ -6,7 +6,9 @@ tags: ["notes", "julyfun", "25", "04"]
 
 ### TLDR
 
-d_ff 对于双层
+对于双层 MLP，若 ffn 宽度为 d_ff，则第一个 MLP 可以理解为查询 x 与 d_ff 个向量的 score，
+
+第二个 MLP 则是把 d_ff_i 视为第 i 个语义向量的权重累加回去.
 
 现代研究认为 FFN 充当了键值存储（Key-Value Memory）。d_ff 越大，模型能记住的“事实知识”就越多。(这么看来也不会缺秩，查询空间可以很大)
 
