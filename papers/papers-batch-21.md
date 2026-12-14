@@ -12,9 +12,11 @@ confidence: 2
 
 mingzhe ye(sjtu), sharpa | https://www.alphaxiv.org/pdf/2611.35793
 
-首先，它有两种 ttt 层，slow loss 一个重建 vlm token 一个重建 action hidden states[1]，然后这个 fast loss 不变.
+首先，它有两种 ttt 层，slow loss 一个重建 vlm token 一个重建 action token[1]，然后这个 fast loss 不变.
 
 其次，它把 ttt 每个 4 步的输出作为输入给 "long-TTT"，slow loss 仍然是重建输入.
+
+robottt 是 hidden states 的 `x += ttt(x)`，但本文是 concat 之类的而且 pi05 和 gr00t 还不一样，而且它不是每一层的，而是用首层 vision token 和 action token.
 
 RMBench 上分数很高. demo 是灵巧手 pick and place，有一个擦盘子能收回还不错.
 
