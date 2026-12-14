@@ -113,8 +113,6 @@ UCSD, adobe, haodong li, zhe lin | A Simple World Action Model, https://www.alph
 
 ## 其他 index
 
-- mem-ttt: robottt 但快速权重部分外挂
-
 - AMP: 苹果的 agentic policies，VLM 写 python 并调用 harness SDK. 没什么特别的但是 robolab 分数很高.
 
 - big bench: https://embodiverse.github.io/
