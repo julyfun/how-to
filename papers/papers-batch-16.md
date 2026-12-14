@@ -135,7 +135,7 @@ yunfan jiang, linxi fan, nvidia & stanford | https://www.alphaxiv.org/pdf/2607.1
 ```python
 W = W0  # 本层、本条序列的初始快速权重
 
-for t in range(seq_len):
+for t in range(T):
     q, k, v = project_qkv(h2[:, t])       # 第 t 个时间步的表示
     W_next = W - lr * grad(loss(f_W(k), v))  # W_next = W_t，由 W_{t-1} 更新
     z[:, t] = f_W_next(q)                 # 用更新后的 W_t 读取
