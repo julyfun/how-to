@@ -144,6 +144,9 @@ for t in range(T): # 每个 chunk 做一次
 h3 = h2 + tanh(alpha) * z
 ```
 
+GDN:
+普通 Linear TTT 对应 alpha_t=1，也就是不带遗忘门的 delta rule.
+
 ## Motubrain 2.0 (129)
 
 生数，谭恒楷 | https://mp.weixin.qq.com/s/Id5LOBW93fMjyTdQXBhkeg https://motubrain.com/motubrain2.0-live
