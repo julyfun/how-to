@@ -151,6 +151,9 @@ GDN 感觉就是一个低通滤波的 Linear Attention （虽然它提出的目�
 - 或者说带门控的 SWA (sliding-window)
 
 robottt 数学上就是用每一层 hidden states 做一个带门控的 linear attention 保存记忆.
+- linear attn: S = v k^t. 它有一个性质就是 Sk = v. 如果让 S2 = v1 k1^t + v2 k2^t，那么 S2 k2 != v2（除非 k1 正交 k2），
+- 为了修补这个噪声，让 `S_2 = S_1 + (v_2 - S_1 k_2) k_2^T` 从而 `S2 k2 = v2`. 如果这样的话，其实 k1 的记忆就没了，
+- 所以加个门控.
 
 ## Motubrain 2.0 (129)
 
