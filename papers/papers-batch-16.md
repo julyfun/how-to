@@ -147,6 +147,11 @@ h3 = h2 + tanh(alpha) * z
 GDN:
 普通 Linear TTT 对应 alpha_t=1，也就是不带遗忘门的 delta rule.
 
+GDN 感觉就是一个低通滤波的 Linear Attention （虽然它提出的目的就是解决 Linear Attention 的噪声）
+- 或者说带门控的 SWA (sliding-window)
+
+robottt 数学上就是用每一层 hidden states 做一个带门控的 linear attention 保存记忆.
+
 ## Motubrain 2.0 (129)
 
 生数，谭恒楷 | https://mp.weixin.qq.com/s/Id5LOBW93fMjyTdQXBhkeg https://motubrain.com/motubrain2.0-live
