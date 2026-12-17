@@ -21,3 +21,7 @@ robottt 是 hidden states 的 `x += ttt(x)`，但本文是 concat 之类的而�
 RMBench 上分数很高. demo 是灵巧手 pick and place，有一个擦盘子能收回还不错.
 
 - [1] slow loss: robottt 则是 BC loss.
+
+### Ora (166)
+
+UCB, haoru xue, guanya shi | https://ora-omni.github.io/
