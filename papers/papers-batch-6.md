@@ -78,7 +78,7 @@ xiaomi 打造了 VLM 自动标注的流水线，并用 10wh UMI 预训练 + 10kh
 
 ## Much Ado About Noising (49)
 
-⭐️⭐️⭐️ CMU, Chaoyi Pan, Max Simchowitz. (: Dispelling the Myths of Generative Robotic Control)
+⭐️⭐️⭐️ CMU, Chaoyi Pan, Max Simchowitz. (Much Ado About Noising: Dispelling the Myths of Generative Robotic Control)
 
 https://simchowitzlabpublic.github.io/much-ado-about-noising-project/
 
