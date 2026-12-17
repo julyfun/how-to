@@ -25,3 +25,5 @@ RMBench 上分数很高. demo 是灵巧手 pick and place，有一个擦盘子�
 ### Ora (166)
 
 UCB, haoru xue, guanya shi | https://ora-omni.github.io/
+
+Qwen3.5-9B backbone
