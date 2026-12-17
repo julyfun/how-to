@@ -26,4 +26,14 @@ RMBench 上分数很高. demo 是灵巧手 pick and place，有一个擦盘子�
 
 UCB, haoru xue, guanya shi | https://ora-omni.github.io/
 
-无 FM 的 VLA. Qwen3.5-9B backbone, 12.6M action decoder
+无 FM 的 VLA. Qwen3.5-9B backbone, 12.6M action decoder，利用 VLM 的 reasoning 能力.
+
+利用这个架构，做了 Dr.GRPO，显著提升了 abc sim task 上的成功率.
+
+无 zero-shot 或 CE.
+
+## XL-VLA (167)
+
+ucsd, guangqi jiang, xueyan zou |
+
+Cross-Hand Latent Representation | https://xl-vla.github.io/
