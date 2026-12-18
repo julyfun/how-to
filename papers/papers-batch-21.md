@@ -62,8 +62,40 @@ hint:  SMPL 是一种参数化的人体模型
 
 - 贡献：大规模训练动捕 + vla
 - 方法: PPO 训动捕，用了重建、token 对齐和 cycle consistency 等训练 codec; 顺便训练了一个 whole-body vla.
-    - PPO actor: 输入本体感觉状态和动作指令 -> 输出的是 29 个关节的目标位置动作分布;
+    - PPO actor: 输入 proprio 历史和动作指令 -> 输出的是 29 个关节的目标位置动作分布;
     - 经过 pd 和仿真;
     - loss: 随后根据机器人实际状态与参考动作之间的姿态、速度等误差计算跟踪奖励，供 PPO 更新策略
 - 消融：增大 FSQ 容量能改善跟踪表现；
 - 限制：高动态动作下，机器人仍可能失去平衡
+
+## Omniretarget (169)
+
+Lujie Yang,  Guanya Shi | https://www.alphaxiv.org/abs/2509.26633
+
+"显式建模并保留智能体、地形和被操作物体之间关键的空间关系与接触关系"
+
+认为轨迹质量足够高 & 没有穿模的话，不需要特别大的奖励工程
+
+## unifiedforce (170)
+
+peiyuan zhi; siyuan huang; corl 2025 oral
+
+通过 impedance control 公式训练估计器估计仿真中得到的力，增强 whole-body manip 监督.
+
+但是它采了 force cmd，使用按几次手柄 L1 采的...
+
+future works: 当前聚焦估计单点力，未来考虑多点力.
+
+## hold my beer (171)
+
+CoRL 2025 | liyi tang, guanya shi
+
+认为 loco 和 mainp 存在奖励矛盾，因此训了上下半身两个 temporal 和 objective 都不同的 policy.
+
+但是这样完全割裂了也不太对...
+
+## steadyTray (172)
+
+IROS 2026 best mobile
+
+
