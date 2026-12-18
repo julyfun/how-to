@@ -60,7 +60,10 @@ UCB, zhengyi luo, yuke zhu | https://www.alphaxiv.org/abs/2511.07820
 
 hint:  SMPL 是一种参数化的人体模型
 
-- 贡献：
-- 方法: PPO 训动捕，用了重建、token 对齐和 cycle consistency 等训练 codec.
+- 贡献：大规模训练动捕 + vla
+- 方法: PPO 训动捕，用了重建、token 对齐和 cycle consistency 等训练 codec; 顺便训练了一个 whole-body vla.
+    - PPO actor: 输入本体感觉状态和动作指令 -> 输出的是 29 个关节的目标位置动作分布;
+    - 经过 pd 和仿真;
+    - loss: 随后根据机器人实际状态与参考动作之间的姿态、速度等误差计算跟踪奖励，供 PPO 更新策略
 - 消融：增大 FSQ 容量能改善跟踪表现；
 - 限制：高动态动作下，机器人仍可能失去平衡
