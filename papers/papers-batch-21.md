@@ -32,8 +32,27 @@ UCB, haoru xue, guanya shi | https://ora-omni.github.io/
 
 无 zero-shot 或 CE.
 
+| 你的问题 | 结论 |
+|---|---|
+| 只做了一个本体吗？ | **是，公开验证的是双臂 YAM + 平行夹爪** |
+| 有做 Cross-embodiment 吗？ | 没有看到跨本体训练或迁移实验 |
+| 有做 Zero-shot 吗？ | 有新任务、新物体、新组合泛化 |
+| 有做 Zero-shot 新本体吗？ | 没有 |
+| SOTA checkpoint 用 EEF 还是 Joint？ | **Relative EEF，Rot6D** |
+| Action tokenizer | FSQ，4096 vocabulary |
+| Action chunk | 5 steps，每个 step 20D |
+| Action tokens | 每个 chunk 5 tokens |
+| 控制频率 | 30 Hz |
+| RL | On-policy Dr. GRPO |
+| RL 环境 | 104 个仿真任务 |
+| Backbone | Qwen3.5-9B |
+
 ## XL-VLA (167)
 
 ucsd, guangqi jiang, xueyan zou |
 
-Cross-Hand Latent Representation | https://xl-vla.github.io/
+Cross-Hand Latent Representation | https://www.alphaxiv.org/abs/2603.10158
+
+在一些 3-6 自由度的手上做了 codec. 架构 pi0
+
+## SONIC (168)
