@@ -49,10 +49,18 @@ UCB, haoru xue, guanya shi | https://ora-omni.github.io/
 
 ## XL-VLA (167)
 
-ucsd, guangqi jiang, xueyan zou |
+ucsd, guangqi jiang, xueyan zou | https://www.alphaxiv.org/abs/2603.10158
 
-Cross-Hand Latent Representation | https://www.alphaxiv.org/abs/2603.10158
-
+Cross-Hand Latent Representation.
 在一些 3-6 自由度的手上做了 codec. 架构 pi0
 
 ## SONIC (168)
+
+UCB, zhengyi luo, yuke zhu | https://www.alphaxiv.org/abs/2511.07820
+
+hint:  SMPL 是一种参数化的人体模型
+
+- 贡献：
+- 方法: PPO 训动捕，用了重建、token 对齐和 cycle consistency 等训练 codec.
+- 消融：增大 FSQ 容量能改善跟踪表现；
+- 限制：高动态动作下，机器人仍可能失去平衡
