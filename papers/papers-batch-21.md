@@ -98,4 +98,12 @@ CoRL 2025 | liyi tang, guanya shi
 
 IROS 2026 best mobile
 
+loco + residual-manip-policy
 
+adapter 发现 film 和另一种就行.
+
+student 需要输入 s_t^obj.
+
+---
+
+science robotics 9月：有机器人打棒球等; mit RAI，眩晕瘫坐
