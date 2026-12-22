@@ -38,7 +38,7 @@ Yuan, Yang Gao | [🌐](https://ftp1-policy.github.io/) | [📃 2606.13102](http
 
 ![](https://how-to-1258460161.cos.ap-shanghai.myqcloud.com/how-to/merged-image.webp)
 
-将各种 tactile sensor 统一投影并输入从零训练的 300M transformer，MoT 中仅需让 action expert 去 attend tactile expert. 依旧使用异构预训练 + 特定任务微调，都仅冻结 siglip.
+将各种 tactile sensor 统一投影并输入从零训练的 300m transformer，mot 中仅需让 action expert 去 attend tactile expert. 依旧使用异构预训练 + 特定任务微调，都仅冻结 siglip.
 
 一些有趣结论 1) 实验发现，pi0.5 比一些基础 tactile 模型表现更优，怀疑是 tactile 信号损害了 action 和 VLM. 2) FTP 动作比 baseline 更平滑. 3) 据说跨传感器时涌现了减速 (slows down the insertion motion based on tactile feedback).
 
