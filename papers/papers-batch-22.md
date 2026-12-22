@@ -8,4 +8,6 @@ assume-you-know: [computer]
 confidence: 2
 ---
 
+## PanoTac (173)
 
+binglin wang, binghao huang, NYU | https://www.alphaxiv.org/pdf/2611.03520v1
