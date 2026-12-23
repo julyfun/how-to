@@ -26,6 +26,22 @@ binglin wang, binghao huang, NYU | https://www.alphaxiv.org/pdf/2611.03520v1
 
 Stanford, Jeannette Bohg, corl workshop | https://www.alphaxiv.org/abs/2610.02338
 
-本文为人手和机器人手分别定制外形，保留 202 个 taxel（触觉单元）及相同的手部区域布局.
+本文为人手和机器人手定制 2 种外形，保留 202 个 taxel（触觉单元）及相同的手部区域布局.
 
 该手套虽然成本较低，但采集的数据没有关节角，仅用作 subtask 辅助监督，无法彻底解决跨本体问题.
+
+- note: dexop 是连杆, dexcap 是外骨骼带手, dexumi 是打印手套
+
+## Sparsh-X (175)
+
+FAIR (meta), UW, Carolina Higuera | https://www.alphaxiv.org/abs/2506.14754
+
+作者试图同时捕捉接触形变、振动、运动和压力等互补信息，将 Digit360 的全部信号直接输入各自的编码器，
+
+用约 100 万条无标注样本自监督训练学生网络，让它从部分输入预测教师网络给出的伪类别分布。
+
+- 图像切成 patch 后线性投影
+- 音频转成 log-mel 频谱再切块
+- IMU 和压力信号分块并投影
+
+随后经过 bottleneck self-attention 交换信息.
