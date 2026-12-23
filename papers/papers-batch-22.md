@@ -11,3 +11,21 @@ confidence: 2
 ## PanoTac (173)
 
 binglin wang, binghao huang, NYU | https://www.alphaxiv.org/pdf/2611.03520v1
+
+传统触觉传感器有几种常见技术路线
+- 压阻式
+- 电容式
+- 磁式：磁铁位移
+- 视触觉：相机拍摄弹性材料
+
+该硬件使用 384 个压阻测点描出接触轮廓，10 个磁力计补充形变方向，以 60 Hz 输出三通道触觉图.
+
+实验测的是那种提瓶子感知其中有没有盐.
+
+## SoTa (174)
+
+Stanford, Jeannette Bohg, corl workshop | https://www.alphaxiv.org/abs/2610.02338
+
+本文为人手和机器人手分别定制外形，保留 202 个 taxel（触觉单元）及相同的手部区域布局.
+
+该手套虽然成本较低，但采集的数据没有关节角，仅用作 subtask 辅助监督，无法彻底解决跨本体问题.
