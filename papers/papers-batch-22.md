@@ -34,7 +34,7 @@ Stanford, Jeannette Bohg, corl workshop | https://www.alphaxiv.org/abs/2610.0233
 
 ## Sparsh-X (175)
 
-FAIR (meta), UW, Carolina Higuera | https://www.alphaxiv.org/abs/2506.14754
+FAIR (meta), UW, Carolina Higuera. corl 2026 oral | https://www.alphaxiv.org/abs/2506.14754
 
 作者试图同时捕捉接触形变、振动、运动和压力等互补信息，将 Digit360 的全部信号直接输入各自的编码器，
 
