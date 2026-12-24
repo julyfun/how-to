@@ -45,3 +45,9 @@ FAIR (meta), UW, Carolina Higuera. corl 2026 oral | https://www.alphaxiv.org/abs
 - IMU 和压力信号分块并投影
 
 随后经过 bottleneck self-attention 交换信息.
+
+## LightManip-0 (176)
+
+亮源新创 https://www.lightorigins.com/blog/lightmanip-0
+
+ora-style AR sys2 + sys1, action tokenizer
