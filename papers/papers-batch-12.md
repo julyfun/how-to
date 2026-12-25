@@ -63,6 +63,9 @@ wm 只预测 1 步，因此并不 conditioned on policy. 而要进行多步预�
 	- <img src="https://how-to-1258460161.cos.ap-shanghai.myqcloud.com/how-to/20261106115133126.png"/>
 	- 通过 BPTT 反传梯度.
 
+- 输入：关节位置和速度、IMU 角速度、机身坐标系下的重力方向、上一时刻动作，以及这些观测的历史序列
+- 输出：29 维关节动作/设定值。动作 $a_t$ 会映射成关节设定值 $q_"setpoint" = α * a_t + q_0$；论文说明，由于 PD 增益较低，这个设定值在控制效果上近似于关节力矩命令。
+
 ```mermaid
 flowchart LR
     S["当前状态 s_t"] --> D["动力学 MLP<br/>2048 → 2048 → 2048"]
