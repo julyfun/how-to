@@ -397,7 +397,7 @@ LiberAI（北京，将闲）
 - Yao 姚卯青: 智元合伙人，觅蜂科技 CEO.
 - Yi 弋力：
 
-- Selen 在我们组里工作过的: https://selen-suyue.github.io/biosite/archives/
+- Selen(yue su) 在我们组里工作过的: https://selen-suyue.github.io/biosite/archives/
 
 ## 硬件
 - Wenhao Chai , 普林斯顿. h100 光追
